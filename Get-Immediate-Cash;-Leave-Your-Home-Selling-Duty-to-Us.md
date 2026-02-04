@@ -8,7 +8,7 @@ This article shares a comprehensive guide to sell your home faster; it also prov
 
 ![alt](https://slite.com/api/files/IihyCRd9_Bbi3l/imgi_2_Top-banner.jpg)
 
-Know Our Process
+**Know Our Process**
 
 Once you provide a service request, our team will inspect your house properly. After doing proper market research and valuation of the property, we can offer you the best price. Once you are ready to accept the offer, [**we will buy the house for fast cash in New York**](https://www.wallstreetoffers.com/). The process can take two days to one week, based on the property.
 
