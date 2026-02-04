@@ -16,7 +16,8 @@ You should get a professional to look at the market and help you figure out the 
 
 In 2026, people who are buying homes are looking at the facts and figures and pricing your home correctly is still the way to get people to make an offer quickly.
 
-People who are buying homes in Brooklyn want to see that the price is right, so you need to make sure you get it right if you want to sell your home
+People who are buying homes in Brooklyn want to see that the price is right, so you need to make sure you get it right if you want to sell your home.
+
 The local market, in Brooklyn, is what will determine how fast you can sell your home, so you need to understand the market.
 
 When it comes to selling a place in Brooklyn, the presentation is really important. Brooklyn buyers want homes that're clean and look nice. They like homes that are staged and well taken care of. If you do some things like paint the walls, get better lights, fix little problems, and hire someone to clean the place, it can make a big difference in how much people think the place is worth.
