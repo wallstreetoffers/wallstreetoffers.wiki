@@ -1,6 +1,6 @@
 We buy houses for fast cash in New York!
 
-Yes, we can help you sell your home faster and sooner. If you are unable find a potential buyer, we can help you provide quick cash. [**We Buy Houses In New York City**](https://www.wallstreetoffers.com/city/new-york/) for the best value as per the current market rate.
+Yes, we can help you sell your home faster and sooner. If you are unable find a potential buyer, we can help you provide quick cash. [**We Buy Houses In New York City**](https://www.wallstreetoffers.com/) for the best value as per the current market rate.
 
 Interested in knowing more about the process?
 
@@ -10,7 +10,7 @@ This article shares a comprehensive guide to sell your home faster; it also prov
 
 **Know Our Process**
 
-Once you provide a service request, our team will inspect your house properly. After doing proper market research and valuation of the property, we can offer you the best price. Once you are ready to accept the offer, [**we will buy the house for fast cash in New York**](https://www.wallstreetoffers.com/). The process can take two days to one week, based on the property.
+Once you provide a service request, our team will inspect your house properly. After doing proper market research and valuation of the property, we can offer you the best price. Once you are ready to accept the offer, we will buy the house for fast cash in New York. The process can take two days to one week, based on the property.
 
 Thankfully, you don’t have to make any changes to the construction as we can buy the house as it is. The best part of your service is that we will visit the property for free and then offer you the best market price. We can directly make an offer, no matter the condition. If you are planning to relocate or have any dispute, like water damage, probate, foundation problems, or more, reach out to us to get an immediate cash offer. Be ready to get a fair cash deal.
 
