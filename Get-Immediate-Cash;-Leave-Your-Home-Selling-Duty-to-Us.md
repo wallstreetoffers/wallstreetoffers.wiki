@@ -6,7 +6,7 @@ Interested in knowing more about the process?
 
 This article shares a comprehensive guide to sell your home faster; it also provides some helpful tips to get the best value for your home.
 
-![alt](https://slite.com/api/files/IihyCRd9_Bbi3l/imgi_2_Top-banner.jpg)
+![alt](https://c10.patreonusercontent.com/4/patreon-media/p/post/149913015/c588ef2a2a4646669d977fc8a3ed3750/eyJhIjoxLCJ3Ijo4MjB9/1.jpg?token-hash=bqHwm6MJL0qMSfKUQ0nVBnFqawjlbOhoYSY8R5XR_So%3D&token-time=1771545600)
 
 **Know Our Process**
 
